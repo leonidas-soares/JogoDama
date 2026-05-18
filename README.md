@@ -190,4 +190,4 @@ java -cp bin jogodama.JogoDama
 
 ## 👨‍🎓 Contexto Acadêmico
 
-Projeto desenvolvido como trabalho de estudo no curso da **UNIFAJ** (Centro Universitário Nossa Senhora Aparecida), com foco na prática de programação orientada a objetos em Java.
+Projeto desenvolvido como trabalho de estudo no curso da **UNIFAJ** (Centro Universitário de Jaguariúna), com foco na prática de programação orientada a objetos em Java.
